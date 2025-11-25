@@ -1,0 +1,30 @@
+# Obsidian 설정 파일 (선택적)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+
+# macOS
+.DS_Store
+
+# 민감 정보가 있는 파일 (필요시 추가)
+*private*.md
+*secret*.md
+
+# 스크립트 환경 변수 (개인별 경로)
+scripts/.env
+
+# 스케줄러 로그 (자동 생성)
+logs/
+
+# 자동 생성 폴더 (개인 데이터 제외, 예제는 포함)
+Summaries/*
+!Summaries/README.md
+!Summaries/.examples/
+
+Interview/자동생성-면접질문.md
+!Interview/.examples/
+
+# DailyLog, Projects, ProblemSolving 예제는 포함
+!DailyLog/.examples/
+!Projects/.examples/
+!ProblemSolving/.examples/
+!TechStack/.examples/
